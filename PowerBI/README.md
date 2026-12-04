@@ -9,3 +9,17 @@ It will include:
 - Top customers by spending
 - Customer purchase frequency
 - Potentially inactive customers
+
+## Power BI Dashboard
+
+The Customer Analysis dashboard has been completed using Power BI.
+
+### Dashboard Preview
+
+![Customer Analysis Dashboard](customer_analysis_dashboard.png)
+
+### Dashboard File
+
+The Power BI project file is available in this folder:
+
+`Customer analysis Dashboard.pbix`
