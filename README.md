@@ -37,4 +37,4 @@ The goal is to understand customer retention, spending patterns, purchase freque
 - Power BI: Customer analysis dashboard (to be added).
 
 ## Project Status
-SQL analysis completed. Power BI dashboard in progress.
+The Power BI dashboard has been completed. It includes customer segmentation, revenue contribution by customer segment, monthly revenue trends, and key customer performance indicators.
